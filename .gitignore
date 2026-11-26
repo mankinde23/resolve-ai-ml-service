@@ -48,3 +48,4 @@ results/
 .DS_Store
 Thumbs.db
 .vscode/
+data/knowledge_index.json
